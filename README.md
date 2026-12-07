@@ -8,6 +8,12 @@ Node.js + Express + PostgreSQL (`pg`) + React app with JWT auth and student CRUD
 - Frontend: React (Vite) on port `5173`
 - Database: PostgreSQL
 
+## GitHub Pages (frontend only)
+
+Live UI: https://faizanadeem06.github.io/student-management-system/
+
+Pages hosts the React app only. Signup/login/CRUD need the Express API + PostgreSQL running locally or elsewhere (`VITE_API_URL`).
+
 ## Project structure
 
 ```text
